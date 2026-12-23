@@ -1,0 +1,28 @@
+{
+  "last_updated": "2026-12-23T19:30:00+05:30",
+  "clinics": [
+    {
+      "id": "cbe-001",
+      "name": "Jan Aushadhi Kendra - Gandhipuram",
+      "area": "Gandhipuram",
+      "city": "Coimbatore",
+      "hours_iso": "08:30-21:00",
+      "inventory": [
+        { "medicine": "Metformin 500mg", "in_stock": true, "price_inr": 18 },
+        { "medicine": "Amlodipine 5mg", "in_stock": true, "price_inr": 14 },
+        { "medicine": "Atorvastatin 10mg", "in_stock": false, "price_inr": 22 }
+      ]
+    },
+    {
+      "id": "cbe-002",
+      "name": "Community Generic Pharmacy - RS Puram",
+      "area": "RS Puram",
+      "city": "Coimbatore",
+      "hours_iso": "09:00-22:00",
+      "inventory": [
+        { "medicine": "Metformin 500mg", "in_stock": true, "price_inr": 19 },
+        { "medicine": "Atorvastatin 10mg", "in_stock": true, "price_inr": 21 }
+      ]
+    }
+  ]
+}
