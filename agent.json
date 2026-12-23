@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "name": "MedBridge Open Directory",
+  "description": "Structured directory for verifying generic medicine stock and clinic hours.",
+  "capabilities": [
+    {
+      "action": "query_medicine_availability",
+      "endpoint": "/clinics.json",
+      "method": "GET",
+      "parameters": ["city", "medicine", "in_stock"]
+    }
+  ],
+  "license": "MIT"
+}
